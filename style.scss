@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+@mixin bg-color($bgColor){
+    background-color: $bgColor;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    @include bg-color(black);
+
+    .section {
+        height: 100%;
+        flex-grow: 1;
+        cursor: pointer;
+        background-size: cover;
+        background-position: center;
+        transition: all ease .2s;
+    }
+
+    .section:hover {
+        flex-grow: 2;
+    }
+
+    .section:nth-child(1) {
+        background-image: url(./assets/mercedes.jpg);
+    }
+    .section:nth-child(2) {
+        background-image: url(./assets/mclaren.jpg);
+    }
+    .section:nth-child(3) {
+        background-image: url(./assets/ferrari.jpg);
+    }
+    .section:nth-child(4) {
+        background-image: url(./assets/redbull.jpg);
+    }
+    .section:nth-child(5) {
+        background-image: url(./assets/aston.jpg);
+    }
+}
